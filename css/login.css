@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Archivo+Black&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Exo 2", sans-serif;
+}
+
+:root {
+    --rojo: #b40003;
+    --negro: #000000;
+    --blanco: #ffffff;
+}
+
+/* ========================
+   NAV
+======================== */
+nav {
+    width: 100%;
+    background: var(--negro);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 10%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    border-bottom: 3px solid var(--rojo);
+}
+
+nav #logo img {
+    width: 120px;
+    
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 10px;
+}
+
+nav ul a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-bottom: 2px solid transparent;
+    transition: .3s;
+}
+
+nav ul a:hover {
+    color: var(--rojo);
+    border-bottom: 2px solid var(--rojo);
+}
+
+/* ========================
+   FONDO
+======================== */
+#fondo {
+    width: 100%;
+    min-height: 100vh;
+    background: url("../img/carros\ .jpeg") center / cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+#fondo::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.70);
+}
+
+/* ========================
+   LOGIN BOX
+======================== */
+#login-box {
+    position: relative;
+    z-index: 5;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    padding: 50px 55px;
+    width: 100%;
+    max-width: 540px;
+    color: var(--blanco);
+}
+
+#login-box h2 {
+    font-family: "Archivo Black", sans-serif;
+    text-align: center;
+    font-size: 26px;
+    letter-spacing: 4px;
+    color: var(--blanco);
+    margin-bottom: 40px;
+}
+
+/* ========================
+   INPUTS
+======================== */
+.input-group {
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.4);
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    transition: .3s;
+}
+
+.input-group:focus-within {
+    border-bottom-color: var(--rojo);
+}
+
+.input-group input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--blanco);
+    font-size: 16px;
+    font-family: "Exo 2", sans-serif;
+}
+
+.input-group input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.input-group i {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 20px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.input-group i:hover {
+    color: var(--blanco);
+}
+
+/* ========================
+   OPCIONES
+======================== */
+.login-opciones {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.login-opciones label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.login-opciones input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--rojo);
+    cursor: pointer;
+}
+
+.login-opciones a {
+    color: rgba(255, 255, 255, 0.75);
+    text-decoration: none;
+    transition: .3s;
+}
+
+.login-opciones a:hover {
+    color: var(--blanco);
+}
+
+/* ========================
+   BOTÓN
+======================== */
+.btn-iniciar {
+    width: 100%;
+    background-color: var(--rojo);
+    color: var(--blanco);
+    border: none;
+    padding: 18px;
+    border-radius: 8px;
+    font-family: "Archivo Black", sans-serif;
+    font-size: 18px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: .3s;
+    margin-bottom: 24px;
+}
+
+.btn-iniciar:hover {
+    background-color: #8a0002;
+}
+
+/* ========================
+   REGISTRO
+======================== */
+.registro-link {
+    text-align: center;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.registro-link a {
+    color: var(--blanco);
+    font-weight: 700;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.registro-link a:hover {
+    color: var(--rojo);
+}

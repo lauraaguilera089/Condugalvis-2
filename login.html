@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - Condugalvis 2</title>
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+  
+
+    <div id="fondo">
+
+        <div id="login-box" style="text-align: center;">
+            <a href="index.html">
+                <img src="img/Logo_-3 1.png" alt=" logo">
+            </a>
+
+            <h2>INICIAR SESIÓN</h2>
+
+            <div class="input-group">
+                <input type="email" placeholder="Correo">
+                <i class="fa-regular fa-envelope"></i>
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Contraseña">
+                <i class="fa-regular fa-eye-slash" id="toggle-pass"></i>
+            </div>
+
+            <div class="login-opciones">
+                <label>
+                    <input type="checkbox"> Recordar
+                </label>
+                <a href="#">¿Olvidaste tu contraseña?</a>
+            </div>
+
+            <button class="btn-iniciar">Ingresar</button>
+
+            <p class="registro-link">
+                ¿No tienes una cuenta? <a href="#">Registrarse</a>
+            </p>
+
+        </div>
+
+    </div>
+
+    <script>
+        const toggle = document.getElementById('toggle-pass');
+        const pass = document.getElementById('password');
+        toggle.addEventListener('click', () => {
+            if (pass.type === 'password') {
+                pass.type = 'text';
+                toggle.classList.replace('fa-eye-slash', 'fa-eye');
+            } else {
+                pass.type = 'password';
+                toggle.classList.replace('fa-eye', 'fa-eye-slash');
+            }
+        });
+    </script>
+
+</body>
+</html>
